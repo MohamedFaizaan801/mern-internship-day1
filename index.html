@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shop quality electronics, accessories and everyday essentials at NovaCart.">
+  <title>NovaCart | E-Commerce Product Showcase</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+  <!-- Sticky Header and Navigation -->
+  <header class="sticky top-0 z-50 bg-white border-b border-gray-200 shadow-sm">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex flex-wrap items-center justify-between gap-4">
+      <a href="#home" class="text-2xl font-extrabold tracking-tight text-indigo-700">NovaCart<span class="text-gray-900">.</span></a>
+      <nav aria-label="Main navigation" class="flex items-center gap-5 text-sm font-medium">
+        <a href="#home" class="hover:text-indigo-700">Home</a>
+        <a href="#products" class="hover:text-indigo-700">Products</a>
+        <a href="#about" class="hover:text-indigo-700">About</a>
+        <a href="#contact" class="hover:text-indigo-700">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home" class="max-w-6xl mx-auto px-4 py-10 space-y-16">
+    <!-- Hero Section -->
+    <section class="rounded-2xl bg-indigo-700 text-white px-6 py-14 md:px-12 md:py-20 text-center">
+      <p class="text-indigo-200 uppercase tracking-widest text-xs font-bold mb-3">Discover something great</p>
+      <h1 class="text-4xl md:text-5xl font-extrabold mb-4">Your Everyday Shopping, Made Better.</h1>
+      <p class="max-w-2xl mx-auto text-indigo-100 mb-8">Explore useful products, modern technology and everyday essentials—all in one place.</p>
+      <a href="#products" class="inline-block bg-white text-indigo-700 px-6 py-3 rounded-lg font-semibold hover:bg-indigo-50">Explore Products</a>
+    </section>
+
+    <!-- Product Showcase: three columns on medium and larger screens -->
+    <section id="products" aria-labelledby="products-title">
+      <div class="text-center mb-8">
+        <p class="text-indigo-700 text-sm font-bold uppercase tracking-wider">Our collection</p>
+        <h2 id="products-title" class="text-3xl font-extrabold mt-2">Featured Products</h2>
+        <p class="text-gray-500 mt-2">A few customer favourites picked for you.</p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+        <article class="bg-white rounded-xl border border-gray-200 overflow-hidden shadow-sm hover:shadow-lg transition">
+          <img src="https://images.unsplash.com/photo-1506224772180-d75b3efbe9be?auto=format&fit=crop&w=900&q=80" alt="Wireless headphones" class="w-full h-52 object-cover" onerror="this.src='https://placehold.co/900x600/e0e7ff/3730a3?text=Wireless+Headphones'">
+          <div class="p-5">
+            <p class="text-xs font-semibold text-indigo-700 uppercase">Audio</p>
+            <h3 class="text-lg font-bold mt-1">Wireless Headphones</h3>
+            <p class="text-sm text-gray-500 mt-2">Enjoy your favourite music with comfortable everyday headphones.</p>
+            <div class="flex items-center justify-between mt-5"><span class="text-xl font-extrabold">₹1,999</span><a href="#contact" class="bg-indigo-700 text-white px-4 py-2 rounded-lg text-sm font-semibold hover:bg-indigo-800">Enquire</a></div>
+          </div>
+        </article>
+
+        <article class="bg-white rounded-xl border border-gray-200 overflow-hidden shadow-sm hover:shadow-lg transition">
+          <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80" alt="Classic wrist watch" class="w-full h-52 object-cover">
+          <div class="p-5">
+            <p class="text-xs font-semibold text-indigo-700 uppercase">Accessories</p>
+            <h3 class="text-lg font-bold mt-1">Classic Wrist Watch</h3>
+            <p class="text-sm text-gray-500 mt-2">A simple, versatile design for work, college and daily use.</p>
+            <div class="flex items-center justify-between mt-5"><span class="text-xl font-extrabold">₹2,499</span><a href="#contact" class="bg-indigo-700 text-white px-4 py-2 rounded-lg text-sm font-semibold hover:bg-indigo-800">Enquire</a></div>
+          </div>
+        </article>
+
+        <article class="bg-white rounded-xl border border-gray-200 overflow-hidden shadow-sm hover:shadow-lg transition">
+          <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80" alt="Red sports shoes" class="w-full h-52 object-cover">
+          <div class="p-5">
+            <p class="text-xs font-semibold text-indigo-700 uppercase">Footwear</p>
+            <h3 class="text-lg font-bold mt-1">Everyday Sneakers</h3>
+            <p class="text-sm text-gray-500 mt-2">Casual sneakers designed for comfortable everyday outings.</p>
+            <div class="flex items-center justify-between mt-5"><span class="text-xl font-extrabold">₹1,799</span><a href="#contact" class="bg-indigo-700 text-white px-4 py-2 rounded-lg text-sm font-semibold hover:bg-indigo-800">Enquire</a></div>
+          </div>
+        </article>
+
+        <article class="bg-white rounded-xl border border-gray-200 overflow-hidden shadow-sm hover:shadow-lg transition">
+          <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=900&q=80" alt="Modern smartphone" class="w-full h-52 object-cover">
+          <div class="p-5">
+            <p class="text-xs font-semibold text-indigo-700 uppercase">Electronics</p>
+            <h3 class="text-lg font-bold mt-1">Smartphone</h3>
+            <p class="text-sm text-gray-500 mt-2">A handy everyday device for communication and entertainment.</p>
+            <div class="flex items-center justify-between mt-5"><span class="text-xl font-extrabold">₹14,999</span><a href="#contact" class="bg-indigo-700 text-white px-4 py-2 rounded-lg text-sm font-semibold hover:bg-indigo-800">Enquire</a></div>
+          </div>
+        </article>
+
+        <article class="bg-white rounded-xl border border-gray-200 overflow-hidden shadow-sm hover:shadow-lg transition">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80" alt="Travel backpack" class="w-full h-52 object-cover">
+          <div class="p-5">
+            <p class="text-xs font-semibold text-indigo-700 uppercase">Lifestyle</p>
+            <h3 class="text-lg font-bold mt-1">Travel Backpack</h3>
+            <p class="text-sm text-gray-500 mt-2">Carry your essentials for classes, commuting and short trips.</p>
+            <div class="flex items-center justify-between mt-5"><span class="text-xl font-extrabold">₹1,299</span><a href="#contact" class="bg-indigo-700 text-white px-4 py-2 rounded-lg text-sm font-semibold hover:bg-indigo-800">Enquire</a></div>
+          </div>
+        </article>
+
+        <article class="bg-white rounded-xl border border-gray-200 overflow-hidden shadow-sm hover:shadow-lg transition">
+          <img src="https://images.unsplash.com/photo-1572569511254-d8f925fe2cbb?auto=format&fit=crop&w=900&q=80" alt="Wireless earbuds" class="w-full h-52 object-cover">
+          <div class="p-5">
+            <p class="text-xs font-semibold text-indigo-700 uppercase">Audio</p>
+            <h3 class="text-lg font-bold mt-1">Wireless Earbuds</h3>
+            <p class="text-sm text-gray-500 mt-2">Compact earbuds for listening while you are on the move.</p>
+            <div class="flex items-center justify-between mt-5"><span class="text-xl font-extrabold">₹1,499</span><a href="#contact" class="bg-indigo-700 text-white px-4 py-2 rounded-lg text-sm font-semibold hover:bg-indigo-800">Enquire</a></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="bg-white border border-gray-200 rounded-2xl p-7 md:p-10 text-center">
+      <h2 class="text-2xl font-extrabold">About NovaCart</h2>
+      <p class="max-w-3xl mx-auto text-gray-600 mt-3">NovaCart is a sample e-commerce product showcase created as an HTML5 and Tailwind CSS internship project. It demonstrates a responsive layout, semantic page sections and product cards. This is a front-end demonstration; orders and payments are not processed.</p>
+    </section>
+
+    <!-- Accessible, browser-validated Contact Form -->
+    <section id="contact" class="max-w-2xl mx-auto bg-white border border-gray-200 rounded-2xl p-6 md:p-8">
+      <div class="text-center mb-6">
+        <h2 class="text-2xl font-extrabold">Contact Us</h2>
+        <p class="text-gray-500 mt-2">Have a question about a product? Send us a message.</p>
+      </div>
+      <form action="#" method="get" class="space-y-4">
+        <div>
+          <label for="fullName" class="block text-sm font-semibold mb-1">Full Name</label>
+          <input id="fullName" name="fullName" type="text" required minlength="2" maxlength="60" placeholder="Enter your name" class="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500">
+        </div>
+        <div>
+          <label for="email" class="block text-sm font-semibold mb-1">Email Address</label>
+          <input id="email" name="email" type="email" required placeholder="you@example.com" class="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500">
+        </div>
+        <div>
+          <label for="product" class="block text-sm font-semibold mb-1">Product of Interest</label>
+          <select id="product" name="product" required class="w-full p-3 border border-gray-300 rounded-lg bg-white focus:outline-none focus:ring-2 focus:ring-indigo-500">
+            <option value="" disabled selected>Select a product</option>
+            <option>Wireless Headphones</option><option>Classic Wrist Watch</option><option>Everyday Sneakers</option><option>Smartphone</option><option>Travel Backpack</option><option>Wireless Earbuds</option>
+          </select>
+        </div>
+        <div>
+          <label for="message" class="block text-sm font-semibold mb-1">Message</label>
+          <textarea id="message" name="message" rows="4" required minlength="10" maxlength="500" placeholder="Write your enquiry here..." class="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500"></textarea>
+        </div>
+        <button type="submit" class="w-full bg-indigo-700 text-white py-3 rounded-lg font-semibold hover:bg-indigo-800 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-600">Submit Enquiry</button>
+        <p class="text-xs text-gray-500">All fields are required. Your browser checks the form before submission. A backend is not connected in this demo.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="bg-gray-900 text-gray-300 text-center px-4 py-7">
+    <p class="font-bold text-white text-lg">NovaCart.</p>
+    <p class="text-sm mt-2">E-Commerce Product Showcase | HTML5 &amp; Tailwind CSS</p>
+    <p class="text-xs mt-3">&copy; 2026 NovaCart. Internship practice project.</p>
+  </footer>
+</body>
+</html>
